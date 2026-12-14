@@ -28,6 +28,9 @@ Previously, the acrylic section was a slider knob for some other quirky stuff bu
 
 ## Images!
 
+### CAD
+Since I zipped my .step file (the file size was too much), Let me include te [OnShape Link](https://cad.onshape.com/documents/7bef7f2d21cdd129527d230d/w/d9c368e18d19cc03e6c54ded/e/090ab100322532063b15a79f?renderMode=0&uiState=6b1faf7817b07f3cd7073b51):
+
 ### Schematic
 <img width="1320" height="885" alt="schematic" src="https://github.com/user-attachments/assets/fe9b84b4-ac5b-4bfc-a95a-14ab35ac6d16" />
 
